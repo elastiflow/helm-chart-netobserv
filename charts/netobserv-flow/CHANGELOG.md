@@ -1,3 +1,13 @@
+## [netobserv-flow-0.13.3] - 2026-12-11
+
+### Bug Fixes
+
+- **netobserv-flow:** Bump collector version to 7.27.4 (#170)
+
+[netobserv-flow-0.13.2..netobserv-flow-0.13.3](https://github.com/elastiflow/helm-chart-netobserv/compare/netobserv-flow-0.13.2...netobserv-flow-0.13.3)
+
+
+
 ## [netobserv-flow-0.13.2] - 2026-11-23
 
 ### Bug Fixes
