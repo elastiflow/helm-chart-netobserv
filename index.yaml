@@ -7,6 +7,33 @@ entries:
         - name: Chart Source
           url: https://github.com/elastiflow/helm-chart-netobserv
     apiVersion: v2
+    appVersion: 7.27.4
+    created: "2026-12-11T14:52:51.147839027Z"
+    description: ElastiFlow NetObserv Flow Collector
+    digest: 71844402f8c00f4eeb9e5863fcb81e4d16d869600264d9d9439c21574e7f205a
+    icon: https://artifacthub.io/image/a7c44004-9982-4ba1-a4c9-c626340d3d38@2x
+    keywords:
+    - netflow
+    - network
+    - flow
+    - observability
+    maintainers:
+    - email: engineering@elastiflow.com
+      name: ElastiFlow Engineering Team
+    name: netobserv-flow
+    sources:
+    - https://github.com/elastiflow/helm-chart-netobserv
+    - https://hub.docker.com/r/elastiflow/flowcollector/
+    type: application
+    urls:
+    - https://github.com/elastiflow/helm-chart-netobserv/releases/download/netobserv-flow-0.13.3/netobserv-flow-0.13.3.tgz
+    version: 0.13.3
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/elastiflow/helm-chart-netobserv
+    apiVersion: v2
     appVersion: 7.27.3
     created: "2026-11-23T15:42:12.724775598Z"
     description: ElastiFlow NetObserv Flow Collector
@@ -830,4 +857,4 @@ entries:
     urls:
     - https://github.com/elastiflow/helm-chart-netobserv/releases/download/netobserv-os-0.1.0/netobserv-os-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-23T15:42:12.724902215Z"
+generated: "2026-12-11T14:52:51.147939875Z"
