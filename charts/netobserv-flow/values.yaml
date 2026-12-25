@@ -378,12 +378,16 @@ autoscaling:
   #         periodSeconds: 15
 
 pdb:
-  minAvailable: 10%
-  # mutually exclusive setting with "minAvailable"
-  # maxUnavailable: 10%
+  # Lets a node drain evict one pod at a time, including when there is only one replica.
+  maxUnavailable: 1
+  # Replaces "maxUnavailable" when set
+  # minAvailable: 10%
+  # Without this, a single pod that is not Ready blocks the drain.
+  unhealthyPodEvictionPolicy: AlwaysAllow
 
 tolerations: []
 affinity: {}
+# When empty, the Kubernetes scheduler still prefers separate nodes and zones.
 topologySpreadConstraints: []
 
 extraVolumes: []

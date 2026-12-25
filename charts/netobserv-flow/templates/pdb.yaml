@@ -6,7 +6,15 @@ metadata:
     {{- include "netobserv.labels" . | nindent 4 }}
 spec:
   {{- with .Values.pdb }}
-  {{- toYaml . | nindent 2 }}
+  {{- $pdb := . }}
+  {{- if not (kindIs "invalid" .minAvailable) }}
+  {{- $pdb = omit $pdb "maxUnavailable" }}
+  {{- end }}
+  {{- /* unhealthyPodEvictionPolicy needs Kubernetes 1.26 */ -}}
+  {{- if semverCompare "<1.26-0" $.Capabilities.KubeVersion.Version }}
+  {{- $pdb = omit $pdb "unhealthyPodEvictionPolicy" }}
+  {{- end }}
+  {{- toYaml $pdb | nindent 2 }}
   {{- end }}
   selector:
     matchLabels:
