@@ -1,3 +1,13 @@
+## [netobserv-flow-0.13.5] - 2026-12-28
+
+### Bug Fixes
+
+- **netobserv-flow:** Let node drains finish with a single replica (#176)
+
+[netobserv-flow-0.13.4..netobserv-flow-0.13.5](https://github.com/elastiflow/helm-chart-netobserv/compare/netobserv-flow-0.13.4...netobserv-flow-0.13.5)
+
+
+
 ## [netobserv-flow-0.13.4] - 2026-12-21
 
 ### Bug Fixes
